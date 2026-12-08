@@ -15,7 +15,7 @@ This repository only hosts the installers (see [Releases](https://github.com/mee
 | **Portable version** | [MeetingReport-Portable.zip](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Portable.zip) | No installation (company PC, USB stick): unzip, then start `meeting_report.exe` |
 | **MeetingReport Mobile** | [MeetingReport-Mobile.apk](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Mobile.apk) | Android — open it from the phone, or scan the QR code shown by the PC |
 
-Current versions: **MeetingReport 1.3.0** and **MeetingReport Mobile 3.7** — see the [release notes](https://github.com/meetingreport/downloads/releases).
+Current versions: **MeetingReport 1.4.0** and **MeetingReport Mobile 3.8** — see the [release notes](https://github.com/meetingreport/downloads/releases).
 
 Then follow the **[quick start](https://meetingreport.fr/en/quick_start.html)** (about 15 minutes, only once).
 
@@ -31,18 +31,18 @@ Then follow the **[quick start](https://meetingreport.fr/en/quick_start.html)** 
 ## 🔒 Privacy and security
 
 - The **audio stays on your PC**: transcription and voice separation run locally.
-- Before any text goes to an AI, your PC **masks names, phone numbers, e-mails, addresses, IBANs and card numbers**; the exact text sent is written in the PC's log.
-- The AI is **optional** and uses **your own key** (Google Gemini or Anthropic Claude): about €0.08 per hour of meeting with Gemini Flash. In "Raw text, without AI" mode, nothing is sent over the Internet.
+- Before any text goes to an AI, your PC **masks names, phone numbers, e-mails, addresses, IBANs and card numbers**; the exact text sent is written in the PC's log. Some e-mail addresses, phone numbers and postal addresses still get through: see the measures on the **[validation page](https://meetingreport.fr/en/validation.html)**.
+- The AI is **optional** and uses **your own key** (Google Gemini or Anthropic Claude): about €0.14 per hour of meeting with Gemini Flash (review and summary included). In "Raw text, without AI" mode, nothing is sent over the Internet.
 - The publisher never receives your audio, transcripts or minutes.
 
-Details: **[security page](https://meetingreport.fr/en/security.html)** (file hashes, network, components) · **[privacy policy](https://meetingreport.fr/en/privacy.html)**.
+Details: **[security page](https://meetingreport.fr/en/security.html)** (file hashes, network, components) · **[validation page](https://meetingreport.fr/en/validation.html)** (measured quality of the three modes) · **[privacy policy](https://meetingreport.fr/en/privacy.html)**.
 
-### Check your download (SHA-256, version 1.3.0)
+### Check your download (SHA-256, version 1.4.0)
 
 ```
-30f5ad99b0b73d36425037f1e322323568d2e92444065962986d244894be81ad  MeetingReport-Setup.exe
-f56c1a00ecbe6c7bc91ba08af3a7032ce6dc67d977e74f4f14bc96b41d71ad75  MeetingReport-Portable.zip
-79287013feb0ec77515f2f7b6fc18c4d5b3ca6d747d319bc3c72fca6508bd258  MeetingReport-Mobile.apk
+748834b105e57ee15985137ab127ddd8d7b98c4cbf2aa504d1a9cabcf85a4a3e  MeetingReport-Setup.exe
+7d999c028e8c16a5a153c926e3b26325976e36abd917ae0d20f490b885f1664e  MeetingReport-Portable.zip
+42231489b385707b863c19c23e33c8d4c3a03b155155d2c498e84c32f7038eb8  MeetingReport-Mobile.apk
 ```
 
 In PowerShell: `Get-FileHash .\MeetingReport-Setup.exe -Algorithm SHA256`
