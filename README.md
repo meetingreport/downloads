@@ -1,7 +1,7 @@
 # MeetingReport™ — downloads
 
 **MeetingReport turns your meetings into Word and PDF minutes, in a few minutes.**
-An Android phone records the meeting, your Windows PC transcribes it locally and recognises who is speaking, and an optional AI writes the summary, the decisions and the action items. The audio never leaves your PC.
+An Android phone records the meeting, your Windows PC transcribes it locally and recognises who is speaking, and an optional AI writes the summary, the decisions and the action items. Three modes: everything on your PC (free), Expert (the sound stays on your PC, personal data masked before the AI) or full cloud AI (the sound goes to Google Gemini: fastest, most accurate).
 
 🌐 Website: **[meetingreport.fr](https://meetingreport.fr/en/)** · [Français](https://meetingreport.fr/) · [Español](https://meetingreport.fr/es/) · [Deutsch](https://meetingreport.fr/de/) · [Italiano](https://meetingreport.fr/it/) · [Português](https://meetingreport.fr/pt/) · [Nederlands](https://meetingreport.fr/nl/)
 
@@ -15,7 +15,7 @@ This repository only hosts the installers (see [Releases](https://github.com/mee
 | **Portable version** | [MeetingReport-Portable.zip](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Portable.zip) | No installation (company PC, USB stick): unzip, then start `meeting_report.exe` |
 | **MeetingReport Mobile** | [MeetingReport-Mobile.apk](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Mobile.apk) | Android — open it from the phone, or scan the QR code shown by the PC |
 
-Current versions: **MeetingReport 1.4.0** and **MeetingReport Mobile 3.8** — see the [release notes](https://github.com/meetingreport/downloads/releases).
+Current versions: **MeetingReport 1.5.0** and **MeetingReport Mobile 3.9** — see the [release notes](https://github.com/meetingreport/downloads/releases).
 
 Then follow the **[quick start](https://meetingreport.fr/en/quick_start.html)** (about 15 minutes, only once).
 
@@ -30,19 +30,19 @@ Then follow the **[quick start](https://meetingreport.fr/en/quick_start.html)** 
 
 ## 🔒 Privacy and security
 
-- The **audio stays on your PC**: transcription and voice separation run locally.
+- In **Everything on this PC** and **Expert** modes, the **audio stays on your PC**: transcription and voice separation run locally. In **full cloud AI** mode, the sound goes to Google Gemini with your paid key; if Gemini refuses it, the PC transcribes it locally.
 - Before any text goes to an AI, your PC **masks names, phone numbers, e-mails, addresses, IBANs and card numbers**; the exact text sent is written in the PC's log. Some e-mail addresses, phone numbers and postal addresses still get through: see the measures on the **[validation page](https://meetingreport.fr/en/validation.html)**.
-- The AI is **optional** and uses **your own key** (Google Gemini or Anthropic Claude): about €0.14 per hour of meeting with Gemini Flash (review and summary included). In "Raw text, without AI" mode, nothing is sent over the Internet.
+- The AI is **optional** and uses **your own key** (Google Gemini or Anthropic Claude): about €0.14 per hour of meeting with Gemini Flash (review and summary included). In "Everything on this PC" mode, nothing is sent over the Internet.
 - The publisher never receives your audio, transcripts or minutes.
 
 Details: **[security page](https://meetingreport.fr/en/security.html)** (file hashes, network, components) · **[validation page](https://meetingreport.fr/en/validation.html)** (measured quality of the three modes) · **[privacy policy](https://meetingreport.fr/en/privacy.html)**.
 
-### Check your download (SHA-256, version 1.4.0)
+### Check your download (SHA-256, version 1.5.0)
 
 ```
-748834b105e57ee15985137ab127ddd8d7b98c4cbf2aa504d1a9cabcf85a4a3e  MeetingReport-Setup.exe
-7d999c028e8c16a5a153c926e3b26325976e36abd917ae0d20f490b885f1664e  MeetingReport-Portable.zip
-42231489b385707b863c19c23e33c8d4c3a03b155155d2c498e84c32f7038eb8  MeetingReport-Mobile.apk
+7e3e73d079e1e431bfcbb1dd2f247b5e23249e9ccaed2696a59cd473b99b6319  MeetingReport-Setup.exe
+d1bd68265184e6fbd92de4355b448afa5013b1655876a4c66cca77e5b1d79276  MeetingReport-Portable.zip
+71a4ddf2f733ba5191d616b8374099fcbbde4a1eb6650a074720ff82ac024410  MeetingReport-Mobile.apk
 ```
 
 In PowerShell: `Get-FileHash .\MeetingReport-Setup.exe -Algorithm SHA256`
