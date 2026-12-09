@@ -15,7 +15,7 @@ This repository only hosts the installers (see [Releases](https://github.com/mee
 | **Portable version** | [MeetingReport-Portable.zip](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Portable.zip) | No installation (company PC, USB stick): unzip, then start `meeting_report.exe` |
 | **MeetingReport Mobile** | [MeetingReport-Mobile.apk](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Mobile.apk) | Android — open it from the phone, or scan the QR code shown by the PC |
 
-Current versions: **MeetingReport 1.5.0** and **MeetingReport Mobile 3.9** — see the [release notes](https://github.com/meetingreport/downloads/releases).
+Current versions: **MeetingReport 1.5.0** and **MeetingReport Mobile 3.10** — see the [release notes](https://github.com/meetingreport/downloads/releases).
 
 Then follow the **[quick start](https://meetingreport.fr/en/quick_start.html)** (about 15 minutes, only once).
 
