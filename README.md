@@ -15,7 +15,7 @@ This repository only hosts the installers (see [Releases](https://github.com/mee
 | **Portable version** | [MeetingReport-Portable.zip](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Portable.zip) | No installation (company PC, USB stick): unzip, then start `meeting_report.exe` |
 | **MeetingReport Mobile** | [MeetingReport-Mobile.apk](https://github.com/meetingreport/downloads/releases/latest/download/MeetingReport-Mobile.apk) | Android — open it from the phone, or scan the QR code shown by the PC |
 
-Current versions: **MeetingReport 1.5.0** and **MeetingReport Mobile 3.11** — see the [release notes](https://github.com/meetingreport/downloads/releases).
+Current versions: **MeetingReport 1.5.1** and **MeetingReport Mobile 3.11** — see the [release notes](https://github.com/meetingreport/downloads/releases).
 
 Then follow the **[quick start](https://meetingreport.fr/en/quick_start.html)** (about 15 minutes, only once).
 
@@ -37,12 +37,12 @@ Then follow the **[quick start](https://meetingreport.fr/en/quick_start.html)** 
 
 Details: **[security page](https://meetingreport.fr/en/security.html)** (file hashes, network, components) · **[validation page](https://meetingreport.fr/en/validation.html)** (measured quality of the three modes) · **[privacy policy](https://meetingreport.fr/en/privacy.html)**.
 
-### Check your download (SHA-256, version 1.5.0)
+### Check your download (SHA-256, version 1.5.1)
 
 ```
-7e3e73d079e1e431bfcbb1dd2f247b5e23249e9ccaed2696a59cd473b99b6319  MeetingReport-Setup.exe
-d1bd68265184e6fbd92de4355b448afa5013b1655876a4c66cca77e5b1d79276  MeetingReport-Portable.zip
-71a4ddf2f733ba5191d616b8374099fcbbde4a1eb6650a074720ff82ac024410  MeetingReport-Mobile.apk
+e78a25247ca551e828d81067eeeaeae45d042d5cf826111ebdfacb189ff0b297  MeetingReport-Setup.exe
+83d5df0d8800ae9c7654f0dcae8287979c90683a7908467ce223e31460ab7de5  MeetingReport-Portable.zip
+c9c432b48e2e9e4f9d66720eccd24b131a53479ad54f592ad07c4e4a98f9aa04  MeetingReport-Mobile.apk
 ```
 
 In PowerShell: `Get-FileHash .\MeetingReport-Setup.exe -Algorithm SHA256`
